@@ -1,0 +1,5 @@
+method,hit,wrong x,wrong range,nothing,median_abs_dx_m,frac_toward_centre,n_wrong_x
+true image,0.8252,0.0447,0.0122,0.1179,1.1430,0.6364,11
+input BPj (coherent),0.7236,0.0976,0.0488,0.1301,1.1430,0.5417,24
+FAKE_envsj 1 sample,0.1748,0.0163,0.0285,0.7805,2.1908,0.5000,4
+FAKE_envsj mean2,0.1748,0.0163,0.0285,0.7805,2.1908,0.5000,4

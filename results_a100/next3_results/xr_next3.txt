@@ -1,0 +1,13 @@
+
+Bright targets (true SCR > 15 dB): 246.  Each method at its own threshold t giving 0.51 false alarms/scene (true image at T)
+                               hit      wrong x  wrong range      nothing   median |dx| of 'wrong x' [m]   toward centre
+true image                    0.83         0.04         0.01         0.12         1.33 (n=10)           0.70   t=0.350
+input BPj (coherent)          0.55         0.09         0.02         0.33         0.90 (n=22)           0.50   t=0.465
+envsj_v3 1 sample             0.43         0.13         0.04         0.39         0.67 (n=33)           0.48   t=0.457
+envsj_v3 mean32               0.58         0.13         0.03         0.26         1.14 (n=31)           0.84   t=0.269
+envsjbpj_v3 1 sample          0.58         0.09         0.04         0.28         1.10 (n=22)           0.50   t=0.434
+envsjbpj_v3 mean32            0.53         0.08         0.04         0.36         1.33 (n=19)           0.58   t=0.469
+envsj_bpt_v3 1 sample         0.30         0.10         0.04         0.56         0.48 (n=25)           0.60   t=0.641
+envsj_bpt_v3 mean32           0.46         0.11         0.05         0.38         0.76 (n=27)           0.85   t=0.182
+toward centre = fraction of 'wrong x' peaks closer to the rail centre line (x=0) than the target
+-> /home/exouser/rw_work/results/xr_check_v3_val_eqfa.png

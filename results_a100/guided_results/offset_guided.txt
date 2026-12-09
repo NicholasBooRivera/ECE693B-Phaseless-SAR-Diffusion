@@ -1,0 +1,11 @@
+isolated bright targets: 205 (left 117, right 88); peak column minus target column [px], 1 px = 9.5 cm
+  data BP                      median +0.00  mean +0.02   left side +0.00   right side +0.00   more than 3 px off: 0.02   + vs - (of those): 3/2
+  data BPj                     median +0.00  mean +0.18   left side +0.00   right side +0.00   more than 3 px off: 0.18   + vs - (of those): 21/16
+  data ENVj                    median +0.00  mean +0.35   left side +0.00   right side +0.00   more than 3 px off: 0.60   + vs - (of those): 71/52
+  data BPT                     median +0.00  mean -0.07   left side +0.00   right side +0.00   more than 3 px off: 0.00   + vs - (of those): 0/0
+  envsj_v3 all 32 samples      median +0.00  mean +0.32   left side +1.00   right side -1.00   more than 3 px off: 0.38   + vs - (of those): 1445/1055
+  envsj_v3 mean32              median +0.00  mean +0.44   left side +1.00   right side -1.00   more than 3 px off: 0.35   + vs - (of those): 42/29
+  envsj_vcfg_v3 all 32 samples median +0.00  mean +0.28   left side +1.00   right side -1.00   more than 3 px off: 0.35   + vs - (of those): 1318/974
+  envsj_vcfg_v3 mean32         median +0.00  mean +0.23   left side +1.00   right side -1.00   more than 3 px off: 0.33   + vs - (of those): 37/30
+  envsj_vcfg_v3_w=1 all 32 samples median +0.00  mean +0.22   left side +1.00   right side +0.00   more than 3 px off: 0.31   + vs - (of those): 1177/881
+  envsj_vcfg_v3_w=1 mean32     median +0.00  mean +0.12   left side +1.00   right side +0.00   more than 3 px off: 0.30   + vs - (of those): 33/29

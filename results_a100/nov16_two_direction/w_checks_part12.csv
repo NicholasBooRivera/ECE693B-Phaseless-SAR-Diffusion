@@ -1,0 +1,17 @@
+check,pair,dir,cal,hits,extras,which
+plain,BBB,N,3.0,3,6,123
+bg-sub,BBB,N,3.0,3,5,123
+plain,BBB,W,3.0,1,1,-2-
+bg-sub,BBB,W,3.0,1,2,-2-
+plain,BTE,N,3.0,2,3,1-3
+bg-sub,BTE,N,3.0,2,4,1-3
+plain,BTE,W,3.0,0,0,---
+bg-sub,BTE,W,3.0,2,7,-23
+plain,ETB,N,3.0,1,4,--3
+bg-sub,ETB,N,3.0,2,4,1-3
+plain,ETB,W,3.0,0,3,---
+bg-sub,ETB,W,3.0,2,7,-23
+plain,TEB,N,3.0,2,5,-23
+bg-sub,TEB,N,3.0,2,4,-23
+plain,TEB,W,3.0,1,2,-2-
+bg-sub,TEB,W,3.0,3,10,123

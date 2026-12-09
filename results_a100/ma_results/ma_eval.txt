@@ -1,0 +1,105 @@
+  ma_one_pass1_k32: 16/500
+  ma_one_pass1_k32: 32/500
+  ma_one_pass1_k32: 48/500
+  ma_one_pass1_k32: 64/500
+  ma_one_pass1_k32: 80/500
+  ma_one_pass1_k32: 96/500
+  ma_one_pass1_k32: 112/500
+  ma_one_pass1_k32: 128/500
+  ma_one_pass1_k32: 144/500
+  ma_one_pass1_k32: 160/500
+  ma_one_pass1_k32: 176/500
+  ma_one_pass1_k32: 192/500
+  ma_one_pass1_k32: 208/500
+  ma_one_pass1_k32: 224/500
+  ma_one_pass1_k32: 240/500
+  ma_one_pass1_k32: 256/500
+  ma_one_pass1_k32: 272/500
+  ma_one_pass1_k32: 288/500
+  ma_one_pass1_k32: 304/500
+  ma_one_pass1_k32: 320/500
+  ma_one_pass1_k32: 336/500
+  ma_one_pass1_k32: 352/500
+  ma_one_pass1_k32: 368/500
+  ma_one_pass1_k32: 384/500
+  ma_one_pass1_k32: 400/500
+  ma_one_pass1_k32: 416/500
+  ma_one_pass1_k32: 432/500
+  ma_one_pass1_k32: 448/500
+  ma_one_pass1_k32: 464/500
+  ma_one_pass1_k32: 480/500
+  ma_one_pass1_k32: 496/500
+  ma_one_pass1_k32: 500/500
+  ma_one_pass2_k32: 16/500
+  ma_one_pass2_k32: 32/500
+  ma_one_pass2_k32: 48/500
+  ma_one_pass2_k32: 64/500
+  ma_one_pass2_k32: 80/500
+  ma_one_pass2_k32: 96/500
+  ma_one_pass2_k32: 112/500
+  ma_one_pass2_k32: 128/500
+  ma_one_pass2_k32: 144/500
+  ma_one_pass2_k32: 160/500
+  ma_one_pass2_k32: 176/500
+  ma_one_pass2_k32: 192/500
+  ma_one_pass2_k32: 208/500
+  ma_one_pass2_k32: 224/500
+  ma_one_pass2_k32: 240/500
+  ma_one_pass2_k32: 256/500
+  ma_one_pass2_k32: 272/500
+  ma_one_pass2_k32: 288/500
+  ma_one_pass2_k32: 304/500
+  ma_one_pass2_k32: 320/500
+  ma_one_pass2_k32: 336/500
+  ma_one_pass2_k32: 352/500
+  ma_one_pass2_k32: 368/500
+  ma_one_pass2_k32: 384/500
+  ma_one_pass2_k32: 400/500
+  ma_one_pass2_k32: 416/500
+  ma_one_pass2_k32: 432/500
+  ma_one_pass2_k32: 448/500
+  ma_one_pass2_k32: 464/500
+  ma_one_pass2_k32: 480/500
+  ma_one_pass2_k32: 496/500
+  ma_one_pass2_k32: 500/500
+  ma_two_k32: 16/500
+  ma_two_k32: 32/500
+  ma_two_k32: 48/500
+  ma_two_k32: 64/500
+  ma_two_k32: 80/500
+  ma_two_k32: 96/500
+  ma_two_k32: 112/500
+  ma_two_k32: 128/500
+  ma_two_k32: 144/500
+  ma_two_k32: 160/500
+  ma_two_k32: 176/500
+  ma_two_k32: 192/500
+  ma_two_k32: 208/500
+  ma_two_k32: 224/500
+  ma_two_k32: 240/500
+  ma_two_k32: 256/500
+  ma_two_k32: 272/500
+  ma_two_k32: 288/500
+  ma_two_k32: 304/500
+  ma_two_k32: 320/500
+  ma_two_k32: 336/500
+  ma_two_k32: 352/500
+  ma_two_k32: 368/500
+  ma_two_k32: 384/500
+  ma_two_k32: 400/500
+  ma_two_k32: 416/500
+  ma_two_k32: 432/500
+  ma_two_k32: 448/500
+  ma_two_k32: 464/500
+  ma_two_k32: 480/500
+  ma_two_k32: 496/500
+  ma_two_k32: 500/500
+true image, pass 1                                   t=0.35 FA=0.52  visible(pass-1 SCR) 0.590  visible(best view) 0.452  bright: hit 0.59 wrong x 0.04 wrong range 0.05 nothing 0.32
+true images, both passes (late fusion)               t=0.42 FA=0.50  visible(pass-1 SCR) 0.576  visible(best view) 0.542  bright: hit 0.75 wrong x 0.05 wrong range 0.05 nothing 0.14
+ONE-direction model, pass 1, mean32                  t=0.25 FA=0.51  visible(pass-1 SCR) 0.329  visible(best view) 0.245  bright: hit 0.38 wrong x 0.10 wrong range 0.05 nothing 0.46
+ONE-direction model, both (late fusion), mean32      t=0.46 FA=0.52  visible(pass-1 SCR) 0.351  visible(best view) 0.303  bright: hit 0.48 wrong x 0.09 wrong range 0.08 nothing 0.34
+TWO-direction model, mean32                          t=0.36 FA=0.52  visible(pass-1 SCR) 0.304  visible(best view) 0.235  bright: hit 0.36 wrong x 0.11 wrong range 0.07 nothing 0.46
+ONE-direction model, pass 1, 1 sample                t=0.43 FA=0.51  visible(pass-1 SCR) 0.272  visible(best view) 0.208  bright: hit 0.31 wrong x 0.13 wrong range 0.06 nothing 0.49
+ONE-direction model, both (late fusion), 1 sample    t=0.58 FA=0.50  visible(pass-1 SCR) 0.274  visible(best view) 0.239  bright: hit 0.38 wrong x 0.11 wrong range 0.09 nothing 0.41
+TWO-direction model, 1 sample                        t=0.42 FA=0.52  visible(pass-1 SCR) 0.325  visible(best view) 0.244  bright: hit 0.37 wrong x 0.10 wrong range 0.04 nothing 0.49
+-> /home/exouser/rw_work/results/ma_eval_v4ma_val.csv

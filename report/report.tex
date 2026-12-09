@@ -1,0 +1,141 @@
+\documentclass{article}
+
+\PassOptionsToPackage{numbers, compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+\title{Phaseless Rail-SAR Imaging of Surface-Laid UXO\\with a Conditional Diffusion Model}
+
+\author{%
+  Nicholas Boo-Rivera \And Run Xu \\
+  Department of Electrical and Computer Engineering, University of Hawai\kern.05em`i at M\=anoa\\
+  ECE 693B Generative AI, Fall 2026
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A rail-mounted synthetic aperture radar (SAR) forms sharp images only if the phase of every echo is known to a fraction of its 7\,cm wavelength; centimetre-level platform, calibration and timing errors destroy it. We ask whether a generative model can form a usable image from echo \emph{magnitudes} alone, and cast this as conditional image generation: a denoising diffusion model learns the distribution of the coherent image given the 61 magnitude-only range profiles of a scan. It is trained on 20{,}000 physics-based MATLAB scenes of surface-laid unexploded ordnance (UXO) in clutter and judged by what a fixed target detector finds in its output. At equal false alarms it finds 32\% of visible targets from magnitudes alone, against 4\% for magnitude-only back-projection and 30\% for coherent back-projection with platform errors. On 15 real scans, run blind, it found all 4 clearly visible targets with 2 weak false guesses in the other 11. We explain why every variant saturates at the same level and report a negative result for a two-direction extension.
+\end{abstract}
+
+\section{Introduction and problem formulation}
+\label{sec:intro}
+
+Our P452 ultra-wideband radar (4.0--4.6\,GHz) slides along a 1.2\,m rail 5--6\,ft above the ground and records an echo at 61 positions 2\,cm apart, looking at a $20\times20$\,ft patch where UXO may lie on the surface (the band does not penetrate soil). Each echo is a complex range profile $s_k(r)$. Back-projection (BP)~\cite{soumekh1999sar} sums the profiles coherently, $I(\mathbf p)=\sum_k w_k\, s_k(R_k(\mathbf p))\,e^{j4\pi f_c R_k(\mathbf p)/c}$, where $R_k(\mathbf p)$ is the distance from rail position $k$ to pixel $\mathbf p$. This works only if each $R_k$ is known to a small fraction of the wavelength. Rail wobble, calibration offsets and timing drift break that, so autofocus is needed. Summing only the \emph{envelopes} $|s_k|$ (envelope BP) is immune to these errors but returns broad rings in which targets vanish (Fig.~\ref{fig:examples}).
+
+\textbf{Problem.} Let $\mathbf y\in\mathbb R_{\ge0}^{61\times191}$ be the envelope stack ($|s_k|$ on 191 slant-range bins), and let $\mathbf x\in[-1,1]^{64\times64}$ be the coherent BP image with error-free phase (in dB, rescaled). Recovering $\mathbf x$ from $\mathbf y$ is ill-posed: dropping phase removes most cross-range information (Sec.~\ref{sec:why}), so many scenes fit one $\mathbf y$. We therefore learn the posterior $p(\mathbf x\mid\mathbf y)$ with a conditional generative model. Posterior samples give a minimum-mean-square-error image (their mean) and a confidence for each detection (the fraction of samples that agree on it). Since finding UXO is the goal, every image is scored by a fixed, separately trained detector at a matched false-alarm rate. Our contributions are a physics-based simulator of the rail setup, a diffusion model on a delay-aligned envelope input with a comparison of recipes and inputs, and a detection-based evaluation in simulation and on real scans, with an analysis of why performance saturates.
+
+\section{Related work}
+\label{sec:related}
+
+Recovering a signal from the magnitudes of linear measurements, $\mathbf y=|A\mathbf x|$, is classical phase retrieval, solved with non-convex methods such as Wirtinger flow~\cite{candes2015wirtinger}. Intensity-only synthetic aperture imaging was studied in~\cite{moscoso2019intensity}, and Kazemi et al.~\cite{kazemi2023phaseless} unroll a spectral estimator with learned denoisers for phaseless SAR on synthetic data. Diffusion models~\cite{ho2020ddpm,song2021ddim} serve as priors for inverse problems in DDRM~\cite{kawar2022ddrm} and DPS~\cite{chung2023dps}, and DOLPH~\cite{shoushtari2022dolph} applies this to phase retrieval. These need an accurate, differentiable forward operator $A$. Conditional image-to-image diffusion~\cite{saharia2022palette} instead learns $p(\mathbf x\mid\mathbf y)$ from pairs; residual diffusion~\cite{mardani2025corrdiff} and InDI~\cite{delbracio2023indi} start from a regression estimate or the degraded image. In SAR, GeoDiff-SAR~\cite{zhang2026geodiff} uses a geometric prior to synthesise missing views. We first prototyped DPS with an unconditional prior at $32\times32$: it cut the focused-image error from 0.93 (envelope BP) to 0.58 (coherent oracle 0.40), but the data residual stalled far above the noise floor. An analytic $A$ misses real hardware effects, so we chose conditional diffusion trained on simulated pairs.
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Simulated training data (MATLAB)}
+\label{sec:data}
+\textbf{Scenes.} Each scene is a $64\times64$ complex reflectivity map of the patch. Bare-soil clutter follows the Oh model~\cite{oh1992soil} at each pixel's incidence angle, with varying moisture and roughness, slopes, undulation and gamma texture. Clutter objects are rocks, metal fragments, vegetation and trees. Each scene holds 0--4 UXO (15\% empty) from seven types (40\,mm grenade to 155\,mm projectile, plus our lab's 4.5\,in steel-pipe surrogate), modelled with near-field physical-optics bodies, fins or base disks, four-path ground bounce and shadow, at random orientation, tilt and scale.
+\textbf{Radar and processing.} Raw scans (61 positions $\times$ 1344 samples) are simulated with the measured pulse spectrum, the two-way antenna beam, $1/R^2$ spreading, a hardware range offset, 8--30\,dB SNR, and correlated platform errors (up to 1\,cm along the rail, 2\,cm in range and height). They then pass through a MATLAB port of our real processor. Per scene we save $\mathbf x$, the coherent BP of the error-corrupted data (\textsc{BPj}), the envelope BP (\textsc{ENVj}), $\mathbf y$, and a clutter-free target-only image that gives each target's signal-to-clutter ratio (SCR).
+In our first data set (v1) clutter hid most targets, so v2 lowered the clutter gain (median SCR 5\,dB). It has 19{,}500 training, 500 held-out and 1{,}000 test scenes (0.45\,s per scene); v3 adds a second viewing direction (Sec.~\ref{sec:ma}).
+
+\subsection{Model}
+\label{sec:model}
+\textbf{Delay-aligned input.} A U-Net works on the image grid, but $\mathbf y$ lives in (rail position, slant range). For each rail position $u_k$ and pixel $\mathbf p=(p_x,p_y)$ we read the envelope at the pixel's slant range, $Y_k(\mathbf p)=y_k\big(R_k(\mathbf p)\big)$ with $R_k=\sqrt{(p_x-u_k)^2+p_y^2+h^2}$ (linear interpolation), giving $\mathbf Y\in\mathbb R^{61\times64\times64}$ (\textsc{ENVSj}). Summing over $k$ gives envelope BP. Keeping the channels apart preserves whether the positions \emph{agree}, the only cross-range cue magnitudes carry.
+\textbf{Network.} A DDPM U-Net~\cite{ho2020ddpm,ronneberger2015unet} with widths $64\cdot(1,2,2,4)$ at resolutions 64 to 8, two residual blocks per level (GroupNorm, SiLU, dropout 0.1), self-attention at $16^2$ and $8^2$, and a sinusoidal time embedding (18.5\,M parameters). The input is $[\mathbf x_t,\mathbf Y]$ (62 channels); the output is the predicted noise.
+\textbf{Training.} With a linear schedule $\beta_t\in[10^{-4},0.02]$, $T{=}1000$, $\bar\alpha_t=\prod_{s\le t}(1-\beta_s)$, we minimise
+\begin{equation}
+\mathcal L(\theta)=\mathbb E_{(\mathbf x,\mathbf Y),\,t,\,\boldsymbol\epsilon\sim\mathcal N(0,I)}
+\big\|\boldsymbol\epsilon-\boldsymbol\epsilon_\theta\big(\sqrt{\bar\alpha_t}\,\mathbf x+\sqrt{1-\bar\alpha_t}\,\boldsymbol\epsilon,\;t,\;\mathbf Y\big)\big\|_2^2 ,
+\end{equation}
+using AdamW~\cite{loshchilov2019adamw} (learning rate $2\times10^{-4}$, batch 64, 50k steps, gradient clip 1, bf16), weight EMA 0.9999, and left--right mirroring (columns and rail order reversed together). This takes about 75\,min on one A100.
+\textbf{Inference.} DDIM~\cite{song2021ddim}, 50 steps, $\eta{=}1$, $K{=}32$ samples per scan (23\,ms each on the A100, 3.4\,s on a CPU). The output image is the sample mean, an estimate of $\mathbb E[\mathbf x\mid\mathbf y]$. A detection's \emph{agreement} is how many of the 32 samples have their own detection within 1\,ft of it.
+\textbf{Detector and decision rule.} A CenterNet-style heatmap detector~\cite{zhou2019objects} on the same backbone, trained with focal loss on error-free coherent images, scores every method. For each method the threshold is set to give 0.5 false alarms per scene on the held-out set, so all methods are compared at equal false alarms.
+\textbf{Variants.} With the same backbone and data we compared (a)~MSE regression; (b)~v-prediction~\cite{salimans2022progressive}, cosine schedule~\cite{nichol2021improved}, Min-SNR-5 weighting~\cite{hang2023minsnr} and 10\% condition dropout for classifier-free guidance~\cite{ho2022cfg}; (c)~residual diffusion on (a)~\cite{mardani2025corrdiff}; (d)~an InDI bridge~\cite{delbracio2023indi} (\textsc{BPj} input only); other inputs (\textsc{ENVj}, \textsc{BPj}, \textsc{ENVSj}+\textsc{BPj}); a clutter-free target; Heun sampling~\cite{karras2022edm}; re-ranking samples by envelope consistency; and a two-direction input (Sec.~\ref{sec:ma}).
+
+\section{Experiments and evaluation}
+\label{sec:exp}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig1.png}
+  \vspace{-1.5em}
+  \caption{Top: held-out simulated scene with four UXO (red circles); mean of 8 samples. Bottom: real Nov~8 scan, processed blind; blue = target in the coherent image, red square = the model's detection (19 of 32 samples agree); mean of 32. The model sees only the envelope stack.}
+  \label{fig:examples}
+\end{figure}
+
+\textbf{Data and metrics.} The 500 held-out scenes hold 965 targets. 497 are \emph{visible} (SCR $>6$\,dB); the rest are hidden in clutter even in the error-free image. 246 are \emph{bright} (SCR $>15$\,dB). The main metric is detection rate at 0.5 false alarms per scene; with $\sim$500 targets, differences below 0.03 are chance. For variants we also report the mean detection rate over 0.125--2 false alarms per scene ($\pm0.044$ at 95\%). Real data are 15 scans from Nov~8 (calibration corrected by 2\,ft), scored blind with a rule fixed in advance and results reported by scan time only.
+
+\begin{table}[t]
+\centering
+\caption{Held-out simulation, detection rate at 0.5 false alarms per scene. ``1 / 32'' = one sample / mean of 32.}
+\label{tab:main}
+\small
+\begin{tabular}{lccc}
+\toprule
+Method & Uses phase & Visible targets & Bright targets \\
+\midrule
+Coherent BP, error-free (ceiling) & yes & 0.60 & 0.81 \\
+Target-only image, no clutter & yes & 0.77 & -- \\
+Coherent BP with platform errors (\textsc{BPj}) & yes & 0.30 & 0.54 \\
+Envelope BP (\textsc{ENVj}) & no & 0.04 & 0.09 \\
+\textbf{Diffusion, envelope stack (ours)} & \textbf{no} & \textbf{0.24 / 0.32} & \textbf{0.42 / 0.57} \\
+Diffusion, \textsc{BPj} input & yes & 0.32 / 0.29 & 0.52 / 0.44 \\
+Diffusion, envelope stack + \textsc{BPj} & yes & 0.36 / 0.35 & 0.58 / 0.52 \\
+\bottomrule
+\end{tabular}
+\vspace{0.4em}
+\caption{Mean detection rate on visible targets over 0.125--2 false alarms per scene ($\pm0.044$); DDIM-50, $\eta{=}1$.}
+\label{tab:variants}
+\begin{tabular}{lccccc}
+\toprule
+Input & Regression (a) & DDPM $\epsilon$ & Variant (b) & Residual (c) & Detector on input \\
+\midrule
+\textsc{BPj} (phase) & 0.30 & 0.34 / 0.30 & 0.38 / 0.30 & 0.31 & 0.40 \\
+\textsc{ENVj} (image) & 0.23 & 0.16 / 0.24 & 0.17 / 0.25 & 0.24 & 0.27 \\
+\textsc{ENVSj} (stack) & 0.28 & 0.25 / 0.30 & 0.28 / 0.32 & 0.29 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Simulation.} From magnitudes alone the model raises visible-target detection from 0.04 to 0.32 (Table~\ref{tab:main}). That matches coherent imaging with platform errors (0.30) and is about half of the error-free ceiling. Averaging matters: one sample finds 0.24, the mean of 32 finds 0.32. Adding \textsc{BPj} as a second input helped in simulation (0.36). No recipe moved the phaseless result beyond chance (Table~\ref{tab:variants}): $\epsilon$-prediction, (b) and (c) all give 0.29--0.32 with the stack (InDI, on \textsc{BPj}, likewise matched its plain model). The stack beats the single envelope image (0.30 vs.\ 0.24), so per-position agreement carries real information. Regression has the best pixel error (skill 0.60 vs.\ 0.59) but detects less (0.28): it predicts a blurred mean in which weak targets fade. Guidance ($w=1$--3), Heun sampling and consistency re-ranking did not help; the check rejected wholly invented targets 80\% of the time, but real samples differ in finer details. A clutter-free target \emph{lowered} detection to 0.25: from magnitudes, a UXO cannot be told from a rock of similar size.
+
+\textbf{Test set.} On a separate 1{,}000-scene test set, scored once with a paired bootstrap (mean detection rate over 0.125--2 false alarms per scene), regression on the stack beat regression on \textsc{BPj} by $+0.046$ (95\% CI $+0.015$ to $+0.075$) and made far fewer false alarms at the error-free image's threshold (0.32 vs.\ 1.41 per scene). Diffusion matched regression only with averaging (0.33 vs.\ 0.32 for 32 samples). A detector trained directly on the stack reached 0.38, above the best reconstruct-then-detect pipeline (0.36, $p=0.001$): for detection alone, reconstruction adds no information.
+
+\textbf{Real scans (blind).} The phaseless model found all 4 targets clearly visible in the coherent images, within 0.3\,ft in range and 0.2--2.5\,ft in cross-range. In the other 11 scans it made 2 weak guesses (6 and 9 of 32 samples agree). Correct detections had 17--22/32 agreement, doubtful ones $\le$13/32. We noticed this split after seeing the answers, so it needs new scans. Variant (b) found 3 targets with 0 false guesses; guidance found 3 with 8. The model that also used phase found 1, with 8 false guesses (6 at one empty spot). This reverses the simulation ranking: real phase errors fall outside the simulated ones, while magnitudes are robust to them by construction.
+
+\subsection{Why performance saturates}
+\label{sec:why}
+\textbf{Information limit.} With bandwidth $B{=}0.6$\,GHz the range resolution is $\delta_r{=}c/2B{=}0.25$\,m. Coherent processing over the $L{=}1.2$\,m rail at slant range $\rho\approx3.5$\,m resolves cross-range to $\lambda\rho/2L\approx0.10$\,m. Magnitudes carry cross-range only through range migration along the rail. For a target at cross-range $x$ this is $\Delta R=\sqrt{(x+L/2)^2+\rho^2}-\sqrt{(x-L/2)^2+\rho^2}\approx Lx/\rho$: 0.17\,m at $x{=}0.5$\,m, less than one range cell. At the centre only the curvature $L^2/8\rho\approx0.05$\,m remains. Phaseless cross-range resolution is thus about $\rho\,\delta_r/L\approx0.7$\,m, seven times coarser than coherent imaging. The posterior is broad in cross-range, the prior fills the gap, and samples pull targets about 10\,cm towards the rail centre; adding \textsc{BPj} removed this bias in simulation. Variants (a)--(c) estimate the same posterior from the same information, so they reach the same detection rate.
+\textbf{Clutter and averaging.} Even the error-free image finds 0.60 of visible targets, against 0.77 for the clutter-free image, so clutter, not the radar, hides the rest. Each sample is a plausible scene, including plausible clutter peaks that the detector counts as false alarms. The mean keeps what the samples agree on, hence 0.24$\to$0.32. With \textsc{BPj} the posterior is already narrow and averaging only blurs targets (0.32$\to$0.29).
+
+\subsection{Extension: two viewing directions (negative result)}
+\label{sec:ma}
+A second pass at $90^\circ$ sees targets from another side; in simulation a target's SCR differs by up to $\sim$20\,dB between views. We trained the same model on both aligned stacks of the v3 scenes (122 channels). On held-out scenes at equal false alarms, combining the two true images raises bright-target detection from 0.59 to 0.75. Combining one-direction model outputs raises it from 0.38 to 0.48, but the joint model reached only 0.35. Its target was the first view's image alone, so targets seen only from the second side were never rewarded. On four real pairs the second view added nothing. Checks traced this to a bright site feature and a likely 0.25\,m calibration offset; subtracting the empty-scene scan raised second-view hits from 2 to 8 of 12, with 26 false detections.
+
+\section{Limitations and conclusion}
+The real test is small: 15 scans from one day, with 4 clear targets judged against the coherent image rather than surveyed positions. Simulated clutter is less busy than real clutter, and a conditional model is tied to one geometry. Still, a conditional diffusion model turns magnitude-only rail-SAR data from unusable (0.04) into images that match coherent imaging with platform errors (0.32 vs.\ 0.30), and it holds up better than phase-using models on real scans. Its limit is the information that magnitudes carry, plus clutter, not the training recipe; for detection alone, a detector on the measurement is preferable. Next steps are surveyed real targets, more realistic clutter, and a two-direction model whose target contains both views.
+
+\begin{ack}
+N.~Boo-Rivera built the P452 setup, the MATLAB simulator and real-scan processing, and trained the later models. R.~Xu trained the first diffusion models and the v-prediction/guidance variant. Writing and code were assisted by Claude (Anthropic); all numbers come from our own runs.
+\end{ack}
+
+{\small
+\bibliographystyle{plainnat}
+\bibliography{refs}
+}
+
+\end{document}

@@ -1,0 +1,109 @@
+detector: 17.6M params on cuda
+time_s=26.8  step=100  loss=2.469  lr=4.037e-05
+time_s=46.8  step=200  loss=2.651  lr=8.018e-05
+time_s=66.7  step=300  loss=2.345  lr=0.0001197
+time_s=86.6  step=400  loss=2.28  lr=0.0001586
+time_s=106.4  step=500  loss=2.406  lr=0.0001966
+time_s=107.4  step=500  channel=BP  pd@0.125=0.1223  pd@0.25=0.1461  pd@0.5=0.1907  pd@1=0.2591  pd@2=0.3036  cpm=0.2044  thr@0.5=0.2689  empty_fire@0.5=0.2037  n_empty=54  loc_err_cm@0.5=9.059  n_visible=497  pd_vis@0.125=0.2354  pd_vis@0.25=0.2777  pd_vis@0.5=0.3602  pd_vis@1=0.4789  pd_vis@2=0.5573  cpm_vis=0.3819
+time_s=108  step=500  channel=BPj  pd@0.125=0.03316  pd@0.25=0.05699  pd@0.5=0.08497  pd@1=0.1337  pd@2=0.1813  cpm=0.09803  thr@0.5=0.3886  empty_fire@0.5=0.2963  n_empty=54  loc_err_cm@0.5=14.99  n_visible=497  pd_vis@0.125=0.0664  pd_vis@0.25=0.1087  pd_vis@0.5=0.161  pd_vis@1=0.2515  pd_vis@2=0.334  cpm_vis=0.1843
+time_s=108.6  step=500  channel=ENVj  pd@0.125=0.003109  pd@0.25=0.00829  pd@0.5=0.01658  pd@1=0.02591  pd@2=0.05389  cpm=0.02155  thr@0.5=0.3225  empty_fire@0.5=0.05556  n_empty=54  loc_err_cm@0.5=14.98  n_visible=497  pd_vis@0.125=0.004024  pd_vis@0.25=0.01408  pd_vis@0.5=0.02817  pd_vis@1=0.04829  pd_vis@2=0.1026  cpm_vis=0.03944
+time_s=128.8  step=600  loss=2.403  lr=0.0001951
+time_s=148.8  step=700  loss=2.476  lr=0.0001934
+time_s=170.2  step=800  loss=2.312  lr=0.0001914
+time_s=193.7  step=900  loss=2.418  lr=0.0001891
+time_s=217.2  step=1000  loss=2.326  lr=0.0001866
+time_s=217.9  step=1000  channel=BP  pd@0.125=0.1368  pd@0.25=0.1751  pd@0.5=0.2301  pd@1=0.2798  pd@2=0.3244  cpm=0.2292  thr@0.5=0.2465  empty_fire@0.5=0.3333  n_empty=54  loc_err_cm@0.5=9.37  n_visible=497  pd_vis@0.125=0.2636  pd_vis@0.25=0.338  pd_vis@0.5=0.4326  pd_vis@1=0.5151  pd_vis@2=0.5956  cpm_vis=0.429
+time_s=218.7  step=1000  channel=BPj  pd@0.125=0.03005  pd@0.25=0.04456  pd@0.5=0.08912  pd@1=0.1399  pd@2=0.1896  cpm=0.09865  thr@0.5=0.363  empty_fire@0.5=0.2963  n_empty=54  loc_err_cm@0.5=14.27  n_visible=497  pd_vis@0.125=0.06036  pd_vis@0.25=0.08451  pd_vis@0.5=0.169  pd_vis@1=0.2636  pd_vis@2=0.3541  cpm_vis=0.1863
+time_s=219.5  step=1000  channel=ENVj  pd@0.125=0.006218  pd@0.25=0.0114  pd@0.5=0.01451  pd@1=0.02694  pd@2=0.04456  cpm=0.02073  thr@0.5=0.2309  empty_fire@0.5=0.1296  n_empty=54  loc_err_cm@0.5=13.69  n_visible=497  pd_vis@0.125=0.01207  pd_vis@0.25=0.02012  pd_vis@0.5=0.02616  pd_vis@1=0.0503  pd_vis@2=0.08048  cpm_vis=0.03783
+time_s=244.2  step=1100  loss=2.308  lr=0.0001839
+time_s=268.1  step=1200  loss=2.235  lr=0.0001809
+time_s=291  step=1300  loss=2.247  lr=0.0001777
+time_s=314.2  step=1400  loss=2.191  lr=0.0001743
+time_s=337.5  step=1500  loss=2.396  lr=0.0001707
+time_s=338.3  step=1500  channel=BP  pd@0.125=0.1451  pd@0.25=0.1803  pd@0.5=0.2155  pd@1=0.2767  pd@2=0.3461  cpm=0.2327  thr@0.5=0.2323  empty_fire@0.5=0.2037  n_empty=54  loc_err_cm@0.5=8.493  n_visible=497  pd_vis@0.125=0.2777  pd_vis@0.25=0.338  pd_vis@0.5=0.4064  pd_vis@1=0.5231  pd_vis@2=0.6358  cpm_vis=0.4362
+time_s=339  step=1500  channel=BPj  pd@0.125=0.03212  pd@0.25=0.05596  pd@0.5=0.08705  pd@1=0.1337  pd@2=0.1876  cpm=0.09927  thr@0.5=0.3416  empty_fire@0.5=0.2222  n_empty=54  loc_err_cm@0.5=14.45  n_visible=497  pd_vis@0.125=0.06036  pd_vis@0.25=0.1026  pd_vis@0.5=0.161  pd_vis@1=0.2475  pd_vis@2=0.3481  cpm_vis=0.1839
+time_s=339.8  step=1500  channel=ENVj  pd@0.125=0.007254  pd@0.25=0.01347  pd@0.5=0.01969  pd@1=0.02798  pd@2=0.0487  cpm=0.02342  thr@0.5=0.1968  empty_fire@0.5=0.1852  n_empty=54  loc_err_cm@0.5=14.28  n_visible=497  pd_vis@0.125=0.01207  pd_vis@0.25=0.02414  pd_vis@0.5=0.03622  pd_vis@1=0.05231  pd_vis@2=0.08451  cpm_vis=0.04185
+time_s=362.6  step=1600  loss=2.228  lr=0.0001669
+time_s=386.4  step=1700  loss=2.208  lr=0.0001629
+time_s=408.8  step=1800  loss=2.18  lr=0.0001588
+time_s=431.4  step=1900  loss=2.218  lr=0.0001545
+time_s=454.4  step=2000  loss=2.242  lr=0.00015
+time_s=455.1  step=2000  channel=BP  pd@0.125=0.1534  pd@0.25=0.1803  pd@0.5=0.2373  pd@1=0.2922  pd@2=0.3534  cpm=0.2433  thr@0.5=0.2539  empty_fire@0.5=0.2778  n_empty=54  loc_err_cm@0.5=8.359  n_visible=497  pd_vis@0.125=0.2978  pd_vis@0.25=0.3421  pd_vis@0.5=0.4467  pd_vis@1=0.5312  pd_vis@2=0.6378  cpm_vis=0.4511
+time_s=455.8  step=2000  channel=BPj  pd@0.125=0.03316  pd@0.25=0.0487  pd@0.5=0.07668  pd@1=0.1316  pd@2=0.172  cpm=0.09244  thr@0.5=0.4168  empty_fire@0.5=0.2963  n_empty=54  loc_err_cm@0.5=14.24  n_visible=497  pd_vis@0.125=0.06237  pd_vis@0.25=0.09256  pd_vis@0.5=0.1429  pd_vis@1=0.2515  pd_vis@2=0.3199  cpm_vis=0.1738
+time_s=456.6  step=2000  channel=ENVj  pd@0.125=0.007254  pd@0.25=0.01451  pd@0.5=0.01969  pd@1=0.03316  pd@2=0.05181  cpm=0.02528  thr@0.5=0.2846  empty_fire@0.5=0.09259  n_empty=54  loc_err_cm@0.5=16.28  n_visible=497  pd_vis@0.125=0.01408  pd_vis@0.25=0.02616  pd_vis@0.5=0.03622  pd_vis@1=0.06237  pd_vis@2=0.09457  cpm_vis=0.04668
+time_s=480.7  step=2100  loss=2.279  lr=0.0001454
+time_s=504.4  step=2200  loss=2.205  lr=0.0001407
+time_s=527.8  step=2300  loss=2.167  lr=0.0001358
+time_s=551.9  step=2400  loss=2.066  lr=0.0001309
+time_s=575.3  step=2500  loss=2.303  lr=0.0001259
+time_s=576  step=2500  channel=BP  pd@0.125=0.1699  pd@0.25=0.1979  pd@0.5=0.2321  pd@1=0.2902  pd@2=0.3482  cpm=0.2477  thr@0.5=0.2613  empty_fire@0.5=0.3148  n_empty=54  loc_err_cm@0.5=8.502  n_visible=497  pd_vis@0.125=0.3239  pd_vis@0.25=0.3763  pd_vis@0.5=0.4346  pd_vis@1=0.5372  pd_vis@2=0.6398  cpm_vis=0.4624
+time_s=576.8  step=2500  channel=BPj  pd@0.125=0.03109  pd@0.25=0.04767  pd@0.5=0.0715  pd@1=0.1316  pd@2=0.1813  cpm=0.09264  thr@0.5=0.4321  empty_fire@0.5=0.2407  n_empty=54  loc_err_cm@0.5=14.26  n_visible=497  pd_vis@0.125=0.05835  pd_vis@0.25=0.09054  pd_vis@0.5=0.1368  pd_vis@1=0.2515  pd_vis@2=0.3421  cpm_vis=0.1759
+time_s=577.5  step=2500  channel=ENVj  pd@0.125=0.006218  pd@0.25=0.01244  pd@0.5=0.02383  pd@1=0.03109  pd@2=0.05596  cpm=0.02591  thr@0.5=0.291  empty_fire@0.5=0.1667  n_empty=54  loc_err_cm@0.5=15.16  n_visible=497  pd_vis@0.125=0.01006  pd_vis@0.25=0.02213  pd_vis@0.5=0.04427  pd_vis@1=0.05835  pd_vis@2=0.1046  cpm_vis=0.04789
+time_s=601.5  step=2600  loss=2.263  lr=0.0001208
+time_s=626  step=2700  loss=2.2  lr=0.0001156
+time_s=650.4  step=2800  loss=2.136  lr=0.0001105
+time_s=673.8  step=2900  loss=2.064  lr=0.0001052
+time_s=696.2  step=3000  loss=2.026  lr=0.0001
+time_s=696.9  step=3000  channel=BP  pd@0.125=0.1637  pd@0.25=0.1979  pd@0.5=0.2508  pd@1=0.3026  pd@2=0.3544  cpm=0.2539  thr@0.5=0.2674  empty_fire@0.5=0.2963  n_empty=54  loc_err_cm@0.5=8.804  n_visible=497  pd_vis@0.125=0.3119  pd_vis@0.25=0.3742  pd_vis@0.5=0.4708  pd_vis@1=0.5533  pd_vis@2=0.6358  cpm_vis=0.4692
+time_s=697.6  step=3000  channel=BPj  pd@0.125=0.03627  pd@0.25=0.05181  pd@0.5=0.08808  pd@1=0.1378  pd@2=0.1782  cpm=0.09845  thr@0.5=0.4206  empty_fire@0.5=0.2778  n_empty=54  loc_err_cm@0.5=14.76  n_visible=497  pd_vis@0.125=0.06841  pd_vis@0.25=0.09859  pd_vis@0.5=0.169  pd_vis@1=0.2596  pd_vis@2=0.336  cpm_vis=0.1863
+time_s=698.3  step=3000  channel=ENVj  pd@0.125=0.003109  pd@0.25=0.007254  pd@0.5=0.01658  pd@1=0.02798  pd@2=0.03938  cpm=0.01886  thr@0.5=0.2451  empty_fire@0.5=0.09259  n_empty=54  loc_err_cm@0.5=14.96  n_visible=497  pd_vis@0.125=0.006036  pd_vis@0.25=0.01207  pd_vis@0.5=0.03018  pd_vis@1=0.0503  pd_vis@2=0.06841  cpm_vis=0.0334
+time_s=722.2  step=3100  loss=2.08  lr=9.477e-05
+time_s=745.9  step=3200  loss=2.209  lr=8.955e-05
+time_s=770.3  step=3300  loss=2.034  lr=8.436e-05
+time_s=793.9  step=3400  loss=1.99  lr=7.921e-05
+time_s=818  step=3500  loss=2.033  lr=7.412e-05
+time_s=818.7  step=3500  channel=BP  pd@0.125=0.1585  pd@0.25=0.1959  pd@0.5=0.2321  pd@1=0.285  pd@2=0.3358  cpm=0.2415  thr@0.5=0.2674  empty_fire@0.5=0.2778  n_empty=54  loc_err_cm@0.5=8.451  n_visible=497  pd_vis@0.125=0.3058  pd_vis@0.25=0.3682  pd_vis@0.5=0.4386  pd_vis@1=0.5292  pd_vis@2=0.6117  cpm_vis=0.4507
+time_s=819.4  step=3500  channel=BPj  pd@0.125=0.02902  pd@0.25=0.04145  pd@0.5=0.08394  pd@1=0.1316  pd@2=0.1896  cpm=0.09513  thr@0.5=0.4282  empty_fire@0.5=0.3148  n_empty=54  loc_err_cm@0.5=14.12  n_visible=497  pd_vis@0.125=0.05634  pd_vis@0.25=0.07847  pd_vis@0.5=0.1569  pd_vis@1=0.2414  pd_vis@2=0.34  cpm_vis=0.1746
+time_s=820.1  step=3500  channel=ENVj  pd@0.125=0.005181  pd@0.25=0.01244  pd@0.5=0.02383  pd@1=0.03523  pd@2=0.04456  cpm=0.02425  thr@0.5=0.2351  empty_fire@0.5=0.1667  n_empty=54  loc_err_cm@0.5=17.04  n_visible=497  pd_vis@0.125=0.008048  pd_vis@0.25=0.02213  pd_vis@0.5=0.04427  pd_vis@1=0.0664  pd_vis@2=0.08451  cpm_vis=0.04507
+time_s=844  step=3600  loss=2.037  lr=6.91e-05
+time_s=868.1  step=3700  loss=2.065  lr=6.416e-05
+time_s=892.9  step=3800  loss=1.95  lr=5.933e-05
+time_s=916.5  step=3900  loss=2.144  lr=5.46e-05
+time_s=940.1  step=4000  loss=2.006  lr=5e-05
+time_s=940.8  step=4000  channel=BP  pd@0.125=0.1648  pd@0.25=0.1938  pd@0.5=0.229  pd@1=0.285  pd@2=0.3306  cpm=0.2406  thr@0.5=0.2991  empty_fire@0.5=0.3519  n_empty=54  loc_err_cm@0.5=8.403  n_visible=497  pd_vis@0.125=0.3199  pd_vis@0.25=0.3662  pd_vis@0.5=0.4306  pd_vis@1=0.5312  pd_vis@2=0.5996  cpm_vis=0.4495
+time_s=941.5  step=4000  channel=BPj  pd@0.125=0.03212  pd@0.25=0.05078  pd@0.5=0.09326  pd@1=0.1358  pd@2=0.1865  cpm=0.09969  thr@0.5=0.4688  empty_fire@0.5=0.2963  n_empty=54  loc_err_cm@0.5=15.21  n_visible=497  pd_vis@0.125=0.06237  pd_vis@0.25=0.09859  pd_vis@0.5=0.1771  pd_vis@1=0.2555  pd_vis@2=0.3421  cpm_vis=0.1871
+time_s=942.3  step=4000  channel=ENVj  pd@0.125=0.009326  pd@0.25=0.01658  pd@0.5=0.02902  pd@1=0.03938  pd@2=0.05285  cpm=0.02943  thr@0.5=0.2814  empty_fire@0.5=0.09259  n_empty=54  loc_err_cm@0.5=16.27  n_visible=497  pd_vis@0.125=0.0161  pd_vis@0.25=0.03219  pd_vis@0.5=0.05433  pd_vis@1=0.07445  pd_vis@2=0.09256  cpm_vis=0.05392
+time_s=966.4  step=4100  loss=2.015  lr=4.554e-05
+time_s=990.1  step=4200  loss=2.041  lr=4.122e-05
+time_s=1015  step=4300  loss=1.897  lr=3.707e-05
+time_s=1039  step=4400  loss=1.968  lr=3.309e-05
+time_s=1061  step=4500  loss=2.03  lr=2.929e-05
+time_s=1062  step=4500  channel=BP  pd@0.125=0.1637  pd@0.25=0.1917  pd@0.5=0.2166  pd@1=0.2756  pd@2=0.343  cpm=0.2381  thr@0.5=0.2991  empty_fire@0.5=0.3148  n_empty=54  loc_err_cm@0.5=8.035  n_visible=497  pd_vis@0.125=0.3139  pd_vis@0.25=0.3622  pd_vis@0.5=0.4024  pd_vis@1=0.5091  pd_vis@2=0.6237  cpm_vis=0.4423
+time_s=1063  step=4500  channel=BPj  pd@0.125=0.03627  pd@0.25=0.05181  pd@0.5=0.09326  pd@1=0.1326  pd@2=0.1855  cpm=0.0999  thr@0.5=0.4688  empty_fire@0.5=0.2778  n_empty=54  loc_err_cm@0.5=15  n_visible=497  pd_vis@0.125=0.06841  pd_vis@0.25=0.09658  pd_vis@0.5=0.1751  pd_vis@1=0.2475  pd_vis@2=0.34  cpm_vis=0.1855
+time_s=1063  step=4500  channel=ENVj  pd@0.125=0.00829  pd@0.25=0.01244  pd@0.5=0.02073  pd@1=0.0342  pd@2=0.03834  cpm=0.0228  thr@0.5=0.2628  empty_fire@0.5=0.1111  n_empty=54  loc_err_cm@0.5=15.6  n_visible=497  pd_vis@0.125=0.01408  pd_vis@0.25=0.02213  pd_vis@0.5=0.03823  pd_vis@1=0.06439  pd_vis@2=0.07243  cpm_vis=0.04225
+time_s=1084  step=4600  loss=1.743  lr=2.569e-05
+time_s=1105  step=4700  loss=1.85  lr=2.229e-05
+time_s=1125  step=4800  loss=1.831  lr=1.91e-05
+time_s=1146  step=4900  loss=1.934  lr=1.613e-05
+time_s=1166  step=5000  loss=1.87  lr=1.34e-05
+time_s=1167  step=5000  channel=BP  pd@0.125=0.1648  pd@0.25=0.1865  pd@0.5=0.2124  pd@1=0.257  pd@2=0.3181  cpm=0.2278  thr@0.5=0.2991  empty_fire@0.5=0.3519  n_empty=54  loc_err_cm@0.5=8.225  n_visible=497  pd_vis@0.125=0.3139  pd_vis@0.25=0.3541  pd_vis@0.5=0.3984  pd_vis@1=0.4769  pd_vis@2=0.5775  cpm_vis=0.4241
+time_s=1168  step=5000  channel=BPj  pd@0.125=0.03316  pd@0.25=0.04249  pd@0.5=0.09223  pd@1=0.1275  pd@2=0.1845  cpm=0.09596  thr@0.5=0.4883  empty_fire@0.5=0.3333  n_empty=54  loc_err_cm@0.5=14.61  n_visible=497  pd_vis@0.125=0.06439  pd_vis@0.25=0.08048  pd_vis@0.5=0.173  pd_vis@1=0.2435  pd_vis@2=0.338  cpm_vis=0.1799
+time_s=1168  step=5000  channel=ENVj  pd@0.125=0.009326  pd@0.25=0.01554  pd@0.5=0.0228  pd@1=0.03731  pd@2=0.04352  cpm=0.0257  thr@0.5=0.2894  empty_fire@0.5=0.1111  n_empty=54  loc_err_cm@0.5=16.93  n_visible=497  pd_vis@0.125=0.0161  pd_vis@0.25=0.02817  pd_vis@0.5=0.04225  pd_vis@1=0.07042  pd_vis@2=0.08249  cpm_vis=0.04789
+time_s=1189  step=5100  loss=1.819  lr=1.09e-05
+time_s=1209  step=5200  loss=1.792  lr=8.645e-06
+time_s=1230  step=5300  loss=1.751  lr=6.642e-06
+time_s=1250  step=5400  loss=1.883  lr=4.894e-06
+time_s=1270  step=5500  loss=1.952  lr=3.407e-06
+time_s=1271  step=5500  channel=BP  pd@0.125=0.1668  pd@0.25=0.1886  pd@0.5=0.2135  pd@1=0.2622  pd@2=0.3306  cpm=0.2323  thr@0.5=0.3007  empty_fire@0.5=0.3333  n_empty=54  loc_err_cm@0.5=8.492  n_visible=497  pd_vis@0.125=0.3159  pd_vis@0.25=0.3561  pd_vis@0.5=0.4004  pd_vis@1=0.4889  pd_vis@2=0.5996  cpm_vis=0.4322
+time_s=1271  step=5500  channel=BPj  pd@0.125=0.03316  pd@0.25=0.04767  pd@0.5=0.09016  pd@1=0.1316  pd@2=0.1813  cpm=0.09679  thr@0.5=0.4922  empty_fire@0.5=0.3148  n_empty=54  loc_err_cm@0.5=15.47  n_visible=497  pd_vis@0.125=0.06439  pd_vis@0.25=0.09054  pd_vis@0.5=0.1751  pd_vis@1=0.2475  pd_vis@2=0.336  cpm_vis=0.1827
+time_s=1272  step=5500  channel=ENVj  pd@0.125=0.009326  pd@0.25=0.01347  pd@0.5=0.01969  pd@1=0.03627  pd@2=0.04352  cpm=0.02446  thr@0.5=0.272  empty_fire@0.5=0.1296  n_empty=54  loc_err_cm@0.5=14.37  n_visible=497  pd_vis@0.125=0.0161  pd_vis@0.25=0.02414  pd_vis@0.5=0.03622  pd_vis@1=0.0664  pd_vis@2=0.08048  cpm_vis=0.04467
+time_s=1292  step=5600  loss=2.099  lr=2.185e-06
+time_s=1312  step=5700  loss=1.972  lr=1.231e-06
+time_s=1333  step=5800  loss=1.907  lr=5.478e-07
+time_s=1353  step=5900  loss=2.022  lr=1.37e-07
+time_s=1374  step=6000  loss=1.944  lr=0
+time_s=1374  step=6000  channel=BP  pd@0.125=0.1637  pd@0.25=0.1896  pd@0.5=0.2114  pd@1=0.2591  pd@2=0.3244  cpm=0.2296  thr@0.5=0.3007  empty_fire@0.5=0.3519  n_empty=54  loc_err_cm@0.5=8.375  n_visible=497  pd_vis@0.125=0.3099  pd_vis@0.25=0.3581  pd_vis@0.5=0.3964  pd_vis@1=0.4809  pd_vis@2=0.5875  cpm_vis=0.4266
+time_s=1375  step=6000  channel=BPj  pd@0.125=0.03212  pd@0.25=0.0487  pd@0.5=0.09016  pd@1=0.1295  pd@2=0.1824  cpm=0.09658  thr@0.5=0.4922  empty_fire@0.5=0.3148  n_empty=54  loc_err_cm@0.5=15.57  n_visible=497  pd_vis@0.125=0.06237  pd_vis@0.25=0.09256  pd_vis@0.5=0.169  pd_vis@1=0.2435  pd_vis@2=0.336  cpm_vis=0.1807
+time_s=1376  step=6000  channel=ENVj  pd@0.125=0.009326  pd@0.25=0.01347  pd@0.5=0.02073  pd@1=0.03316  pd@2=0.04145  cpm=0.02363  thr@0.5=0.272  empty_fire@0.5=0.1296  n_empty=54  loc_err_cm@0.5=15.67  n_visible=497  pd_vis@0.125=0.0161  pd_vis@0.25=0.02414  pd_vis@0.5=0.03823  pd_vis@1=0.06237  pd_vis@2=0.07646  cpm_vis=0.04346
+done: best val cpm on BP = 0.254
+resumed runs/det_bp_v3 at step 6000
+detector: 17.6M params on cuda
+evaluating best.pt
+time_s=4.7  step=6000  channel=BP  pd@0.125=0.1637  pd@0.25=0.1979  pd@0.5=0.2508  pd@1=0.3026  pd@2=0.3544  cpm=0.2539  thr@0.5=0.2674  empty_fire@0.5=0.2963  n_empty=54  loc_err_cm@0.5=8.804  n_visible=497  pd_vis@0.125=0.3119  pd_vis@0.25=0.3742  pd_vis@0.5=0.4708  pd_vis@1=0.5533  pd_vis@2=0.6358  cpm_vis=0.4692
+time_s=5.4  step=6000  channel=BPj  pd@0.125=0.03627  pd@0.25=0.05181  pd@0.5=0.08808  pd@1=0.1378  pd@2=0.1782  cpm=0.09845  thr@0.5=0.4206  empty_fire@0.5=0.2778  n_empty=54  loc_err_cm@0.5=14.76  n_visible=497  pd_vis@0.125=0.06841  pd_vis@0.25=0.09859  pd_vis@0.5=0.169  pd_vis@1=0.2596  pd_vis@2=0.336  cpm_vis=0.1863
+time_s=5.9  step=6000  channel=ENVj  pd@0.125=0.003109  pd@0.25=0.007254  pd@0.5=0.01658  pd@1=0.02798  pd@2=0.03938  cpm=0.01886  thr@0.5=0.2451  empty_fire@0.5=0.09259  n_empty=54  loc_err_cm@0.5=14.96  n_visible=497  pd_vis@0.125=0.006036  pd_vis@0.25=0.01207  pd_vis@0.5=0.03018  pd_vis@1=0.0503  pd_vis@2=0.06841  cpm_vis=0.0334
+time_s=6.6  step=6000  channel=BPT  pd@0.125=0.4238  pd@0.25=0.4881  pd@0.5=0.5617  pd@1=0.6301  pd@2=0.6974  cpm=0.5602  thr@0.5=0.2736  empty_fire@0.5=0  n_empty=54  loc_err_cm@0.5=8.226  n_visible=497  pd_vis@0.125=0.5252  pd_vis@0.25=0.5956  pd_vis@0.5=0.6499  pd_vis@1=0.6962  pd_vis@2=0.7445  cpm_vis=0.6423
+BP {"grenade_40mm": [0.047619047619047616, 105], "mortar_60mm": [0.22641509433962265, 106], "mortar_81mm": [0.29411764705882354, 102], "projectile_105mm": [0.31896551724137934, 116], "projectile_155mm": [0.33, 100], "rocket_2.75in": [0.16666666666666666, 108], "pipe_4.5in_x_12in": [0.2926829268292683, 328]}
+BPj {"grenade_40mm": [0.01904761904761905, 105], "mortar_60mm": [0.08490566037735849, 106], "mortar_81mm": [0.08823529411764706, 102], "projectile_105mm": [0.07758620689655173, 116], "projectile_155mm": [0.13, 100], "rocket_2.75in": [0.06481481481481481, 108], "pipe_4.5in_x_12in": [0.10975609756097561, 328]}
+ENVj {"grenade_40mm": [0.0, 105], "mortar_60mm": [0.02830188679245283, 106], "mortar_81mm": [0.0, 102], "projectile_105mm": [0.017241379310344827, 116], "projectile_155mm": [0.03, 100], "rocket_2.75in": [0.027777777777777776, 108], "pipe_4.5in_x_12in": [0.01524390243902439, 328]}
+BPT {"grenade_40mm": [0.26666666666666666, 105], "mortar_60mm": [0.6792452830188679, 106], "mortar_81mm": [0.7352941176470589, 102], "projectile_105mm": [0.6637931034482759, 116], "projectile_155mm": [0.56, 100], "rocket_2.75in": [0.28703703703703703, 108], "pipe_4.5in_x_12in": [0.6219512195121951, 328]}

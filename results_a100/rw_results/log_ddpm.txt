@@ -1,0 +1,13 @@
+  sampled ddpm_envsj_v3@eta=1,k=32: (500, 32, 1, 64, 64), 22.8 ms per sample
+scored ddpm:ddpm_envsj_v3@eta=1,k=32/s1
+scored ddpm:ddpm_envsj_v3@eta=1,k=32/mean4
+scored ddpm:ddpm_envsj_v3@eta=1,k=32/mean8
+scored ddpm:ddpm_envsj_v3@eta=1,k=32/mean16
+scored ddpm:ddpm_envsj_v3@eta=1,k=32/mean32
+method                                   psnrfan_gain_db       ssim      skill  tgt_skill  rng_skill   xr_skill        cpm    cpm_vis pd_vis@0.5   pd_vis@T       fa@T
+ddpm:ddpm_envsj_v3@eta=1,k=32/mean     19.265      3.904      0.148      0.585      0.535      0.739      0.342      0.156      0.293      0.298      0.294      0.438
+ddpm:ddpm_envsj_v3@eta=1,k=32/mean     19.360      3.997      0.151      0.594      0.543      0.746      0.358      0.160      0.301      0.314      0.282      0.376
+ddpm:ddpm_envsj_v3@eta=1,k=32/mean     18.732      3.390      0.131      0.531      0.487      0.695      0.242      0.155      0.291      0.286      0.306      0.602
+ddpm:ddpm_envsj_v3@eta=1,k=32/mean     19.080      3.732      0.142      0.567      0.523      0.722      0.305      0.162      0.301      0.306      0.306      0.508
+ddpm:ddpm_envsj_v3@eta=1,k=32/s1       17.074      1.708      0.091      0.309      0.250      0.543     -0.148      0.134      0.249      0.243      0.292      0.920
+reg:reg_envsj_v3                       19.374      4.016      0.152      0.595      0.532      0.723      0.340      0.150      0.285      0.306      0.264      0.282

@@ -1,0 +1,16 @@
+  sampled ddpm_bpj_v3: (500, 8, 1, 64, 64)
+scored ddpm:ddpm_bpj_v3/s1
+scored ddpm:ddpm_bpj_v3/mean8
+  sampled ddpm_envj_v3: (500, 8, 1, 64, 64)
+scored ddpm:ddpm_envj_v3/s1
+scored ddpm:ddpm_envj_v3/mean8
+  sampled ddpm_envsj_v3: (500, 8, 1, 64, 64)
+scored ddpm:ddpm_envsj_v3/s1
+scored ddpm:ddpm_envsj_v3/mean8
+method                                   psnrfan_gain_db       ssim      skill  tgt_skill  rng_skill   xr_skill        cpm    cpm_vis pd_vis@0.5   pd_vis@T       fa@T
+ddpm:ddpm_bpj_v3/mean8                 19.846      4.470      0.249      0.634      0.656      0.817      0.524      0.190      0.351      0.342      0.475      1.192
+ddpm:ddpm_bpj_v3/s1                    17.598      2.201      0.169      0.382      0.448      0.688      0.204      0.178      0.334      0.292      0.449      1.020
+ddpm:ddpm_envj_v3/mean8                18.665      3.236      0.129      0.514      0.415      0.700      0.221      0.120      0.222      0.227      0.239      0.626
+ddpm:ddpm_envj_v3/s1                   16.404      0.965      0.076      0.177      0.103      0.464     -0.342      0.080      0.146      0.127      0.191      1.074
+ddpm:ddpm_envsj_v3/mean8               18.967      3.600      0.138      0.555      0.495      0.716      0.290      0.153      0.287      0.288      0.294      0.546
+ddpm:ddpm_envsj_v3/s1                  16.702      1.332      0.082      0.246      0.225      0.498     -0.216      0.126      0.235      0.229      0.292      1.076

@@ -1,0 +1,23 @@
+{
+ "run": "det_envj_v3a",
+ "seed": 0,
+ "steps": 6000,
+ "batch": 64,
+ "lr": 0.0002,
+ "eval_every": 1000,
+ "ckpt_min": 5.0,
+ "amp": "bf16",
+ "input": "ENVj",
+ "sigma": 1.0,
+ "radius": 3.0,
+ "match": "footprint",
+ "base": 64,
+ "labels": "apparent",
+ "eval_only": false,
+ "eval_channels": "ENVj",
+ "split": "val",
+ "data": "v3",
+ "host": "Jadoom",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

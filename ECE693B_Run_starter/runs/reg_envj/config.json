@@ -1,0 +1,17 @@
+{
+ "run": "reg_envj",
+ "seed": 0,
+ "steps": 15000,
+ "batch": 64,
+ "lr": 0.0002,
+ "eval_every": 1000,
+ "ckpt_min": 5.0,
+ "amp": "bf16",
+ "cond": "ENVj",
+ "base": 64,
+ "dropout": 0.1,
+ "loss": "mse",
+ "host": "Jadoom",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

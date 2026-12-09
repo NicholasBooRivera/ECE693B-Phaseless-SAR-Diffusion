@@ -1,0 +1,263 @@
+{
+ "BBB": {
+  "TWO-direction model": {
+   "detections_ft": [
+    [
+     9.8,
+     13.6,
+     0.36
+    ]
+   ],
+   "hits": 0,
+   "which": [
+    false,
+    false,
+    false
+   ],
+   "extras": 1,
+   "err_ft": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "ONE-direction model, pass 1": {
+   "detections_ft": [
+    [
+     8.6,
+     11.7,
+     0.6
+    ],
+    [
+     10.5,
+     9.8,
+     0.6
+    ]
+   ],
+   "hits": 2,
+   "which": [
+    true,
+    true,
+    false
+   ],
+   "extras": 0,
+   "err_ft": [
+    0.656993626300895,
+    0.49410588440130926,
+    NaN
+   ]
+  },
+  "ONE-direction model, late fusion": {
+   "detections_ft": [
+    [
+     8.6,
+     11.7,
+     0.6
+    ],
+    [
+     10.5,
+     9.8,
+     0.6
+    ]
+   ],
+   "hits": 2,
+   "which": [
+    true,
+    true,
+    false
+   ],
+   "extras": 0,
+   "err_ft": [
+    0.656993626300895,
+    0.49410588440130926,
+    NaN
+   ]
+  }
+ },
+ "BTE": {
+  "TWO-direction model": {
+   "detections_ft": [
+    [
+     10.8,
+     9.2,
+     0.54
+    ]
+   ],
+   "hits": 0,
+   "which": [
+    false,
+    false,
+    false
+   ],
+   "extras": 1,
+   "err_ft": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "ONE-direction model, pass 1": {
+   "detections_ft": [
+    [
+     7.3,
+     11.7,
+     0.62
+    ],
+    [
+     11.4,
+     9.2,
+     0.54
+    ]
+   ],
+   "hits": 1,
+   "which": [
+    true,
+    false,
+    false
+   ],
+   "extras": 1,
+   "err_ft": [
+    0.7139787286747414,
+    NaN,
+    NaN
+   ]
+  },
+  "ONE-direction model, late fusion": {
+   "detections_ft": [
+    [
+     7.3,
+     11.7,
+     0.62
+    ],
+    [
+     11.4,
+     9.2,
+     0.54
+    ],
+    [
+     14.5,
+     2.7,
+     0.5
+    ]
+   ],
+   "hits": 1,
+   "which": [
+    true,
+    false,
+    false
+   ],
+   "extras": 2,
+   "err_ft": [
+    0.7139787286747414,
+    NaN,
+    NaN
+   ]
+  }
+ },
+ "ETB": {
+  "TWO-direction model": {
+   "detections_ft": [],
+   "hits": 0,
+   "which": [
+    false,
+    false,
+    false
+   ],
+   "extras": 0,
+   "err_ft": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "ONE-direction model, pass 1": {
+   "detections_ft": [
+    [
+     10.8,
+     7.7,
+     0.33
+    ]
+   ],
+   "hits": 0,
+   "which": [
+    false,
+    false,
+    false
+   ],
+   "extras": 1,
+   "err_ft": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "ONE-direction model, late fusion": {
+   "detections_ft": [],
+   "hits": 0,
+   "which": [
+    false,
+    false,
+    false
+   ],
+   "extras": 0,
+   "err_ft": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  }
+ },
+ "TEB": {
+  "TWO-direction model": {
+   "detections_ft": [
+    [
+     10.5,
+     10.5,
+     0.36
+    ]
+   ],
+   "hits": 1,
+   "which": [
+    false,
+    true,
+    false
+   ],
+   "extras": 0,
+   "err_ft": [
+    NaN,
+    0.6629126073623883,
+    NaN
+   ]
+  },
+  "ONE-direction model, pass 1": {
+   "detections_ft": [],
+   "hits": 0,
+   "which": [
+    false,
+    false,
+    false
+   ],
+   "extras": 0,
+   "err_ft": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "ONE-direction model, late fusion": {
+   "detections_ft": [],
+   "hits": 0,
+   "which": [
+    false,
+    false,
+    false
+   ],
+   "extras": 0,
+   "err_ft": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  }
+ }
+}

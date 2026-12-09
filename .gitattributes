@@ -1,0 +1,7 @@
+# Shell scripts run on the Linux cloud instance: always LF
+*.sh text eol=lf
+*.py text eol=lf
+*.m  text
+*.ps1 text eol=crlf
+*.png binary
+*.pdf binary

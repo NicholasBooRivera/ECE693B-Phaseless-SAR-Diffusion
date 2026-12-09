@@ -1,0 +1,5 @@
+BBB {'TWO-direction model': (0, 1), 'ONE-direction model, pass 1': (2, 0), 'ONE-direction model, late fusion': (2, 0)}
+BTE {'TWO-direction model': (0, 1), 'ONE-direction model, pass 1': (1, 1), 'ONE-direction model, late fusion': (1, 2)}
+ETB {'TWO-direction model': (0, 0), 'ONE-direction model, pass 1': (0, 1), 'ONE-direction model, late fusion': (0, 0)}
+TEB {'TWO-direction model': (1, 0), 'ONE-direction model, pass 1': (0, 0), 'ONE-direction model, late fusion': (0, 0)}
+-> /home/exouser/rw_work/results/real_ma

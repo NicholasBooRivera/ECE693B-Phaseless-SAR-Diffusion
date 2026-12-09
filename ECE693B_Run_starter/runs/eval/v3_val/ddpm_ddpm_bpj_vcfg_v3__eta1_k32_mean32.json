@@ -1,0 +1,68 @@
+{
+ "method": "ddpm:ddpm_bpj_vcfg_v3@eta=1,k=32/mean32",
+ "split": "val",
+ "detector": "det_bp_v3a",
+ "det_labels": "apparent",
+ "n_scenes": 500,
+ "n_visible": 497,
+ "family": "diffusion",
+ "input": "BPj",
+ "run": "ddpm_bpj_vcfg_v3",
+ "k": 32,
+ "sampler_opts": {
+  "sampler": "ddim",
+  "steps": 50,
+  "eta": 1.0,
+  "churn": 0.0,
+  "w": 0.0
+ },
+ "recipe": {
+  "cond": "BPj",
+  "param": "v",
+  "schedule": "cosine",
+  "min_snr": 5.0,
+  "cond_drop": 0.1,
+  "residual": "",
+  "bridge_noise": 0.2,
+  "steps": 50000
+ },
+ "sec_per_sample": 0.02241535669565201,
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "k_used": 32,
+ "psnr": 20.146879196166992,
+ "ssim": 0.27305084466934204,
+ "fan_gain_db": 4.791024230821552,
+ "skill": 0.6585094928741455,
+ "skill_ci": [
+  0.631054699420929,
+  0.6852312088012695
+ ],
+ "tgt_skill": 0.6823804974555969,
+ "tgt_skill_ci": [
+  0.6513265371322632,
+  0.7120423913002014
+ ],
+ "rng_skill": 0.8175915479660034,
+ "rng_skill_ci": [
+  0.798458456993103,
+  0.8330684304237366
+ ],
+ "xr_skill": 0.5529935359954834,
+ "xr_skill_ci": [
+  0.5257828831672668,
+  0.579657793045044
+ ],
+ "cpm": 0.16103626943005184,
+ "pd@0.5": 0.15233160621761657,
+ "empty_fire@0.5": 0.4074074074074074,
+ "cpm_vis": 0.29657947686116704,
+ "pd_vis@0.5": 0.28169014084507044,
+ "pd_vis@0.5_ci": [
+  0.2421425880814135,
+  0.32123769360872734
+ ],
+ "thr@0.5": 0.4765796363353729,
+ "pd_vis@T": 0.43661971830985913,
+ "fa@T": 1.328,
+ "unc_corr": 0.17665618658065796
+}

@@ -1,0 +1,18 @@
+
+Detection rate at equal false alarms (own threshold t per method), by true SCR [dB] (val, 965 targets)
+                                        <-5   -5..0    0..3    3..6   6..10  10..15     >15   pd(>6dB)   FA/scene
+n targets                               176     132      81      79     113     138     246
+true image (t=0.35)                    0.01    0.01    0.01    0.11    0.25    0.49    0.81      0.596      0.506
+input BPT (no clutter) (t=0.35)        0.61    0.64    0.64    0.81    0.72    0.70    0.83      0.769      0.502
+input BPj (coherent) (t=0.46)          0.03    0.00    0.00    0.01    0.04    0.09    0.54      0.302      0.498
+input ENVj (envelope) (t=0.24)         0.02    0.00    0.00    0.00    0.01    0.00    0.09      0.044      0.504
+envsj_v3 1 sample (t=0.46)             0.00    0.00    0.01    0.04    0.04    0.09    0.42      0.241      0.494
+envsj_v3 mean32 (t=0.27)               0.00    0.00    0.00    0.01    0.02    0.12    0.57      0.318      0.506
+envsj_v3 rw best (t=0.44)              0.01    0.01    0.00    0.03    0.05    0.08    0.48      0.270      0.498
+envsj_vcfg_v3 1 sample (t=0.44)        0.00    0.00    0.00    0.04    0.03    0.08    0.45      0.252      0.498
+envsj_vcfg_v3 mean32 (t=0.29)          0.00    0.01    0.00    0.03    0.03    0.11    0.58      0.322      0.506
+envsj_vcfg_v3_w=1 1 sample (t=0.49)    0.00    0.00    0.01    0.05    0.04    0.09    0.50      0.282      0.502
+envsj_vcfg_v3_w=1 mean32 (t=0.35)      0.00    0.01    0.00    0.03    0.03    0.12    0.56      0.318      0.506
+envsjbpj_v3 1 sample (t=0.43)          0.01    0.00    0.01    0.01    0.06    0.22    0.58      0.360      0.502
+envsjbpj_v3 mean32 (t=0.47)            0.01    0.02    0.01    0.04    0.11    0.24    0.52      0.348      0.498
+-> /home/exouser/rw_work/results/scr_breakdown_v3_val_eqfa.png

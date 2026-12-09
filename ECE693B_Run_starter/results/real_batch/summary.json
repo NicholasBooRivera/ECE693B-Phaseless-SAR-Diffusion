@@ -1,0 +1,58 @@
+{
+ "20261108_130425": {
+  "model": [],
+  "coherent": [],
+  "envelope": []
+ },
+ "20261108_130650": {
+  "model": [],
+  "coherent": [],
+  "envelope": []
+ },
+ "20261108_130855": {
+  "model": [
+   {
+    "score": 0.3,
+    "x_ft": 1.1,
+    "range_ft": 10.8,
+    "support": "19/32"
+   }
+  ],
+  "coherent": [
+   {
+    "score": 0.6,
+    "x_ft": -0.2,
+    "range_ft": 10.5
+   }
+  ],
+  "envelope": []
+ },
+ "20261108_131331": {
+  "model": [],
+  "coherent": [],
+  "envelope": []
+ },
+ "20261108_131544": {
+  "model": [
+   {
+    "score": 0.55,
+    "x_ft": -2.0,
+    "range_ft": 10.5,
+    "support": "14/32"
+   }
+  ],
+  "coherent": [
+   {
+    "score": 0.61,
+    "x_ft": 0.2,
+    "range_ft": 10.5
+   }
+  ],
+  "envelope": []
+ },
+ "20261108_131756": {
+  "model": [],
+  "coherent": [],
+  "envelope": []
+ }
+}

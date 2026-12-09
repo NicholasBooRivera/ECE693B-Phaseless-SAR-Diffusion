@@ -1,0 +1,19 @@
+== 11-30 12:16 start
+== 11-30 12:16   score ddpm:ddpm_envsj_v3@k=32 ddpm:ddpm_envsj_v3@eta=1,k=32 ddpm:ddpm_envsj_v3@eta=0.5 ddpm:ddpm_envsj_v3@steps=25 ddpm:ddpm_envsj_v3@steps=100 ddpm:ddpm_envsj_v3@sampler=heun,steps=18 ddpm:ddpm_envsj_v3@sampler=heun,steps=18,churn=40
+== 11-30 12:36   score ddpm:ddpm_bpj_v3@k=32 ddpm:ddpm_bpj_v3@eta=1,k=32 ddpm:ddpm_bpj_v3@eta=0.5 ddpm:ddpm_bpj_v3@steps=25 ddpm:ddpm_bpj_v3@steps=100 ddpm:ddpm_bpj_v3@sampler=heun,steps=18 ddpm:ddpm_bpj_v3@sampler=heun,steps=18,churn=40
+== 11-30 12:56   score ddpm:ddpm_envj_v3@k=32 ddpm:ddpm_envj_v3@eta=1,k=32 ddpm:ddpm_envj_v3@eta=0.5 ddpm:ddpm_envj_v3@steps=25 ddpm:ddpm_envj_v3@steps=100 ddpm:ddpm_envj_v3@sampler=heun,steps=18 ddpm:ddpm_envj_v3@sampler=heun,steps=18,churn=40
+== 11-30 13:15 train ddpm_envsj_res_v3 --cond ENVSj --residual reg_envsj_v3
+== 11-30 14:28   score ddpm:ddpm_envsj_res_v3@k=32 ddpm:ddpm_envsj_res_v3@eta=1,k=32
+== 11-30 14:41 train ddpm_bpj_res_v3 --cond BPj --residual reg_bpj_v3
+== 11-30 15:52   score ddpm:ddpm_bpj_res_v3@k=32 ddpm:ddpm_bpj_res_v3@eta=1,k=32
+== 11-30 16:05 train ddpm_envsj_vcfg_v3 --cond ENVSj --param v --schedule cosine --min-snr 5 --cond-drop 0.1
+== 11-30 17:18   score ddpm:ddpm_envsj_vcfg_v3@k=32 ddpm:ddpm_envsj_vcfg_v3@eta=1,k=32 ddpm:ddpm_envsj_vcfg_v3@w=1 ddpm:ddpm_envsj_vcfg_v3@w=3
+== 11-30 17:36 train ddpm_bpj_vcfg_v3 --cond BPj --param v --schedule cosine --min-snr 5 --cond-drop 0.1
+== 11-30 18:48   score ddpm:ddpm_bpj_vcfg_v3@k=32 ddpm:ddpm_bpj_vcfg_v3@eta=1,k=32 ddpm:ddpm_bpj_vcfg_v3@w=1 ddpm:ddpm_bpj_vcfg_v3@w=3
+== 11-30 19:06 train ddpm_bpj_indi_v3 --cond BPj --param bridge
+== 11-30 20:17   score ddpm:ddpm_bpj_indi_v3@k=32 ddpm:ddpm_bpj_indi_v3@steps=10 ddpm:ddpm_bpj_indi_v3@steps=100
+== 11-30 20:27 train ddpm_envj_res_v3 --cond ENVj --residual reg_envj_v3
+== 11-30 21:38   score ddpm:ddpm_envj_res_v3@k=32 ddpm:ddpm_envj_res_v3@eta=1,k=32
+== 11-30 21:51 train ddpm_envj_vcfg_v3 --cond ENVj --param v --schedule cosine --min-snr 5 --cond-drop 0.1
+== 11-30 23:02   score ddpm:ddpm_envj_vcfg_v3@k=32 ddpm:ddpm_envj_vcfg_v3@eta=1,k=32 ddpm:ddpm_envj_vcfg_v3@w=1 ddpm:ddpm_envj_vcfg_v3@w=3
+== 11-30 23:20 done

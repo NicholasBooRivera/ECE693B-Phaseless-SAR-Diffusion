@@ -1,0 +1,68 @@
+detector: 17.6M params on cuda
+time_s=24.9  step=100  loss=2.497  lr=4.037e-05
+time_s=44.9  step=200  loss=2.745  lr=8.018e-05
+time_s=64.9  step=300  loss=2.546  lr=0.0001197
+time_s=84.7  step=400  loss=2.404  lr=0.0001586
+time_s=104.6  step=500  loss=2.501  lr=0.0001966
+time_s=124.6  step=600  loss=2.535  lr=0.0001951
+time_s=144.6  step=700  loss=2.474  lr=0.0001934
+time_s=164.7  step=800  loss=2.447  lr=0.0001914
+time_s=185.6  step=900  loss=2.471  lr=0.0001891
+time_s=205.4  step=1000  loss=2.572  lr=0.0001866
+time_s=206.4  step=1000  channel=BPj  pd@0.125=0.09223  pd@0.25=0.1285  pd@0.5=0.1824  pd@1=0.2736  pd@2=0.3337  cpm=0.2021  thr@0.5=0.2674  empty_fire@0.5=0.4074  n_empty=54  loc_err_cm@0.5=13.58  n_visible=497  pd_vis@0.125=0.171  pd_vis@0.25=0.2394  pd_vis@0.5=0.3441  pd_vis@1=0.507  pd_vis@2=0.6036  cpm_vis=0.373
+time_s=333.9  step=1100  loss=2.433  lr=0.0001839
+time_s=545.7  step=1200  loss=2.328  lr=0.0001809
+time_s=576.5  step=1300  loss=2.399  lr=0.0001777
+time_s=596.3  step=1400  loss=2.267  lr=0.0001743
+time_s=616.8  step=1500  loss=2.539  lr=0.0001707
+time_s=636.6  step=1600  loss=2.527  lr=0.0001669
+time_s=656.6  step=1700  loss=2.335  lr=0.0001629
+time_s=676.7  step=1800  loss=2.429  lr=0.0001588
+time_s=696.9  step=1900  loss=2.427  lr=0.0001545
+time_s=716.8  step=2000  loss=2.308  lr=0.00015
+time_s=717.4  step=2000  channel=BPj  pd@0.125=0.09223  pd@0.25=0.1368  pd@0.5=0.1917  pd@1=0.2922  pd@2=0.342  cpm=0.211  thr@0.5=0.2524  empty_fire@0.5=0.3148  n_empty=54  loc_err_cm@0.5=12.08  n_visible=497  pd_vis@0.125=0.173  pd_vis@0.25=0.2575  pd_vis@0.5=0.3642  pd_vis@1=0.5453  pd_vis@2=0.6237  cpm_vis=0.3928
+time_s=737.8  step=2100  loss=2.368  lr=0.0001454
+time_s=759.3  step=2200  loss=2.385  lr=0.0001407
+time_s=779.8  step=2300  loss=2.272  lr=0.0001358
+time_s=799.9  step=2400  loss=2.19  lr=0.0001309
+time_s=820.5  step=2500  loss=2.453  lr=0.0001259
+time_s=841.4  step=2600  loss=2.441  lr=0.0001208
+time_s=862.6  step=2700  loss=2.356  lr=0.0001156
+time_s=883  step=2800  loss=2.361  lr=0.0001105
+time_s=904.2  step=2900  loss=2.276  lr=0.0001052
+time_s=924.6  step=3000  loss=2.303  lr=0.0001
+time_s=925.3  step=3000  channel=BPj  pd@0.125=0.1047  pd@0.25=0.1378  pd@0.5=0.1938  pd@1=0.2756  pd@2=0.3492  cpm=0.2122  thr@0.5=0.2798  empty_fire@0.5=0.3333  n_empty=54  loc_err_cm@0.5=13.04  n_visible=497  pd_vis@0.125=0.2012  pd_vis@0.25=0.2596  pd_vis@0.5=0.3642  pd_vis@1=0.5131  pd_vis@2=0.6358  cpm_vis=0.3948
+time_s=946.2  step=3100  loss=2.246  lr=9.477e-05
+time_s=966.5  step=3200  loss=2.263  lr=8.955e-05
+time_s=986.6  step=3300  loss=2.348  lr=8.436e-05
+time_s=1007  step=3400  loss=2.273  lr=7.921e-05
+time_s=1029  step=3500  loss=2.315  lr=7.412e-05
+time_s=1050  step=3600  loss=2.311  lr=6.91e-05
+time_s=1071  step=3700  loss=2.296  lr=6.416e-05
+time_s=1092  step=3800  loss=2.212  lr=5.933e-05
+time_s=1112  step=3900  loss=2.324  lr=5.46e-05
+time_s=1133  step=4000  loss=2.255  lr=5e-05
+time_s=1134  step=4000  channel=BPj  pd@0.125=0.1026  pd@0.25=0.1316  pd@0.5=0.1938  pd@1=0.2891  pd@2=0.3513  cpm=0.2137  thr@0.5=0.2926  empty_fire@0.5=0.2963  n_empty=54  loc_err_cm@0.5=12.68  n_visible=497  pd_vis@0.125=0.1952  pd_vis@0.25=0.2515  pd_vis@0.5=0.3702  pd_vis@1=0.5272  pd_vis@2=0.6318  cpm_vis=0.3952
+time_s=1155  step=4100  loss=2.272  lr=4.554e-05
+time_s=1176  step=4200  loss=2.172  lr=4.122e-05
+time_s=1197  step=4300  loss=2.242  lr=3.707e-05
+time_s=1217  step=4400  loss=2.243  lr=3.309e-05
+time_s=1238  step=4500  loss=2.179  lr=2.929e-05
+time_s=1259  step=4600  loss=2.111  lr=2.569e-05
+time_s=1279  step=4700  loss=2.051  lr=2.229e-05
+time_s=1300  step=4800  loss=1.978  lr=1.91e-05
+time_s=1321  step=4900  loss=2.239  lr=1.613e-05
+time_s=1341  step=5000  loss=2.001  lr=1.34e-05
+time_s=1342  step=5000  channel=BPj  pd@0.125=0.09119  pd@0.25=0.1202  pd@0.5=0.1969  pd@1=0.2756  pd@2=0.3295  cpm=0.2027  thr@0.5=0.3294  empty_fire@0.5=0.4074  n_empty=54  loc_err_cm@0.5=13.78  n_visible=497  pd_vis@0.125=0.173  pd_vis@0.25=0.2294  pd_vis@0.5=0.3622  pd_vis@1=0.503  pd_vis@2=0.5936  cpm_vis=0.3722
+time_s=1363  step=5100  loss=2.213  lr=1.09e-05
+time_s=1383  step=5200  loss=2.07  lr=8.645e-06
+time_s=1403  step=5300  loss=1.92  lr=6.642e-06
+time_s=1424  step=5400  loss=2.047  lr=4.894e-06
+time_s=1444  step=5500  loss=2.161  lr=3.407e-06
+time_s=1465  step=5600  loss=2.37  lr=2.185e-06
+time_s=1486  step=5700  loss=2.325  lr=1.231e-06
+time_s=1507  step=5800  loss=2.173  lr=5.478e-07
+time_s=1527  step=5900  loss=2.278  lr=1.37e-07
+time_s=1547  step=6000  loss=2.119  lr=0
+time_s=1548  step=6000  channel=BPj  pd@0.125=0.0943  pd@0.25=0.1223  pd@0.5=0.201  pd@1=0.2808  pd@2=0.3409  cpm=0.2079  thr@0.5=0.3259  empty_fire@0.5=0.3889  n_empty=54  loc_err_cm@0.5=14.3  n_visible=497  pd_vis@0.125=0.1791  pd_vis@0.25=0.2294  pd_vis@0.5=0.3682  pd_vis@1=0.5131  pd_vis@2=0.6097  cpm_vis=0.3799
+done: best val cpm on BPj = 0.214

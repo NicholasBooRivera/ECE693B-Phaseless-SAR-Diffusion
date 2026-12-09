@@ -1,0 +1,20 @@
+{
+ "run": "det_bp",
+ "seed": 0,
+ "steps": 15000,
+ "batch": 64,
+ "lr": 0.0002,
+ "eval_every": 1000,
+ "ckpt_min": 5.0,
+ "amp": "bf16",
+ "input": "BP",
+ "sigma": 1.0,
+ "radius": 3.0,
+ "base": 64,
+ "eval_only": true,
+ "eval_channels": "BP,BPj,ENVj",
+ "split": "val",
+ "host": "Jadoom",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}

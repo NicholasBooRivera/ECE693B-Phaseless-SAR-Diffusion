@@ -1,0 +1,69 @@
+{
+ "method": "ddpm:ddpm_envsj_vcfg_v3@eta=1,w=1,k=32/mean8",
+ "split": "val",
+ "detector": "det_bp_v3a",
+ "det_labels": "apparent",
+ "n_scenes": 500,
+ "n_visible": 497,
+ "family": "diffusion",
+ "input": "ENVSj",
+ "run": "ddpm_envsj_vcfg_v3",
+ "k": 32,
+ "sampler_opts": {
+  "sampler": "ddim",
+  "steps": 50,
+  "eta": 1.0,
+  "churn": 0.0,
+  "w": 1.0
+ },
+ "recipe": {
+  "cond": "ENVSj",
+  "target": "BP",
+  "param": "v",
+  "schedule": "cosine",
+  "min_snr": 5.0,
+  "cond_drop": 0.1,
+  "residual": "",
+  "bridge_noise": 0.2,
+  "steps": 50000
+ },
+ "sec_per_sample": 0.04519830615818501,
+ "gpu": "GRID A100X-20C",
+ "k_used": 8,
+ "psnr": 18.993091583251953,
+ "ssim": 0.14632967114448547,
+ "fan_gain_db": 3.652204279416773,
+ "skill": 0.5575875639915466,
+ "skill_ci": [
+  0.5227298736572266,
+  0.5916807055473328
+ ],
+ "tgt_skill": 0.5326924324035645,
+ "tgt_skill_ci": [
+  0.49395617842674255,
+  0.5699334144592285
+ ],
+ "rng_skill": 0.6991696357727051,
+ "rng_skill_ci": [
+  0.6691524386405945,
+  0.7267256379127502
+ ],
+ "xr_skill": 0.2825133800506592,
+ "xr_skill_ci": [
+  0.23664744198322296,
+  0.32243403792381287
+ ],
+ "cpm": 0.17036269430051815,
+ "pd@0.5": 0.16476683937823836,
+ "empty_fire@0.5": 0.3333333333333333,
+ "cpm_vis": 0.3158953722334004,
+ "pd_vis@0.5": 0.30985915492957744,
+ "pd_vis@0.5_ci": [
+  0.2692027560397495,
+  0.35051555381940536
+ ],
+ "thr@0.5": 0.39606815576553345,
+ "pd_vis@T": 0.3319919517102616,
+ "fa@T": 0.682,
+ "unc_corr": 0.12479043751955032
+}

@@ -1,0 +1,22 @@
+{
+ "run": "ddpm_bpj_v3",
+ "seed": 0,
+ "steps": 50000,
+ "batch": 64,
+ "lr": 0.0002,
+ "eval_every": 5000,
+ "ckpt_min": 5.0,
+ "amp": "bf16",
+ "cond": "BPj",
+ "T": 1000,
+ "schedule": "linear",
+ "base": 64,
+ "dropout": 0.1,
+ "ema": 0.9999,
+ "sample_steps": 50,
+ "n_check": 64,
+ "data": "v3",
+ "host": "radarp452",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA A100-SXM4-40GB"
+}
